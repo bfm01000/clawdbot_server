@@ -1,0 +1,1 @@
+{\n  "name": "clawdbot_server",\n  "version": "1.0.0",\n  "description": "Configuration for ClawdBot server",\n  "settings": {\n    "port": 3000,\n    "env": "production",\n    "logLevel": "info",\n    "database": {\n      "host": "localhost",\n      "port": 5432,\n      "user": "dbuser",\n      "password": "secret",\n      "name": "clawdbot"\n    }\n  }\n}
